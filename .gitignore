@@ -1,0 +1,7 @@
+/build/
+/node_modules/
+/target/
+/.dev.vars
+/.wrangler/
+.DS_Store
+/.idea

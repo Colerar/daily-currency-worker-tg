@@ -1,0 +1,15 @@
+name = "daily-currency-worker-tg"
+main = "build/index.js"
+compatibility_date = "2026-08-08"
+
+[build]
+command = "cargo install -q \"worker-build@0.8.5\" && worker-build --release --no-panic-recovery"
+
+[triggers]
+crons = ["0 * * * *"]
+
+[vars]
+CURRENCY_NAME = "美元"
+
+[secrets]
+required = ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "MANUAL_RUN_TOKEN"]
