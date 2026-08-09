@@ -54,3 +54,12 @@ cargo test
 cargo clippy --all-targets -- -D warnings
 cargo check --target wasm32-unknown-unknown
 ```
+
+# License
+
+Licensed under
+
+- [CC0 1.0 Universal](LICENSE-CC0)
+- [MIT License](LICENSE-MIT)
+
+at your option.

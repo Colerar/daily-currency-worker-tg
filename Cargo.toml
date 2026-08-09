@@ -3,7 +3,7 @@ name = "daily-currency-worker-tg"
 version = "0.1.0"
 edition = "2021"
 description = "Cloudflare Worker that posts Bank of China exchange rates to Telegram"
-license = "MIT"
+license = "CC0-1.0 OR MIT"
 
 [lib]
 crate-type = ["cdylib", "rlib"]
@@ -11,13 +11,11 @@ crate-type = ["cdylib", "rlib"]
 [dependencies]
 frankenstein = "0.50.2"
 scraper = "0.27.0"
-serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 snafu = "0.9.2"
 # worker-build 0.8.5 is currently validated against this wasm-bindgen release.
 wasm-bindgen = "=0.2.125"
 worker = "0.8.5"
-worker-macros = "0.8.5"
 
 [profile.release]
 codegen-units = 1

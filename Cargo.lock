@@ -108,12 +108,10 @@ version = "0.1.0"
 dependencies = [
  "frankenstein",
  "scraper",
- "serde",
  "serde_json",
  "snafu",
  "wasm-bindgen",
  "worker",
- "worker-macros",
 ]
 
 [[package]]
